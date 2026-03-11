@@ -10,6 +10,9 @@ class HobbyBase(BaseModel):
 class HobbyCreate(HobbyBase):
     pass
 
+class HobbyUpdate(HobbyBase):
+    pass
+
 class Hobby(HobbyBase):
     id: int
     created_at: datetime
